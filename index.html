@@ -3,62 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#4a2638">
-  <title>Gloire & Thamar — Notre célébration</title>
+  <meta name="theme-color" content="#442536">
+  <meta name="description" content="Célébrez avec Gloire et Thamar et partagez vos souvenirs de mariage.">
+  <title>Gloire &amp; Thamar — Notre célébration</title>
   <style>
-    :root{--wine:#4a2638;--rose:#a45f70;--cream:#fffaf5;--gold:#c9a66b;--ink:#33272b}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--cream);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
-    header{min-height:88vh;display:grid;place-items:center;padding:48px 20px;text-align:center;color:white;background:linear-gradient(rgba(48,24,37,.68),rgba(48,24,37,.72)),url("images/photo-3.jpg") center 42%/cover}
-    .hero-content{max-width:720px}.eyebrow{color:#f0d7b1;letter-spacing:.18em;text-transform:uppercase;font-size:.82rem}h1{margin:12px 0;font-size:clamp(3rem,9vw,6rem);font-weight:normal}.ornament{color:#e8c995;font-size:2rem}.hero-content p{font-size:1.2rem}
-    nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;flex-wrap:wrap;gap:24px;padding:14px;background:rgba(255,250,245,.96);border-bottom:1px solid #eadfd9}nav a{color:var(--wine);text-decoration:none;font-size:.95rem}nav a:hover{color:var(--rose)}
-    main{max-width:1050px;margin:auto;padding:0 20px}section{padding:76px 0}.intro,.section-heading{text-align:center}h2{margin:0 0 12px;color:var(--wine);font-size:clamp(2rem,5vw,3rem);font-weight:normal}.intro p{max-width:720px;margin:16px auto}.welcome{color:var(--rose);font-weight:bold}
-    .events{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:32px}.event{padding:26px;background:white;border:1px solid #eee2dc;border-radius:14px;box-shadow:0 8px 24px rgba(74,38,56,.06)}.event-date{color:var(--rose);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}.event h3{margin:8px 0;color:var(--wine)}.map-link{display:inline-block;margin-top:10px;color:var(--wine);font-weight:bold}
-    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:32px}.gallery button{overflow:hidden;padding:0;border:0;border-radius:12px;background:#eee;cursor:zoom-in}.gallery img{display:block;width:100%;height:310px;object-fit:cover;transition:transform .3s ease}.gallery button:hover img{transform:scale(1.04)}.caption{display:block;padding:10px;color:var(--ink);background:white;text-align:left}
-    .guestbook{padding:36px 22px;border-radius:16px;background:#f4e9e7;text-align:center}.guestbook a{display:inline-block;margin-top:12px;padding:12px 22px;color:white;background:var(--wine);border-radius:24px;text-decoration:none}footer{padding:28px 20px;color:white;background:var(--wine);text-align:center}
-    dialog{width:min(92vw,900px);max-height:90vh;padding:10px;border:0;border-radius:12px;background:white}dialog::backdrop{background:rgba(0,0,0,.8)}dialog img{display:block;max-width:100%;max-height:78vh;margin:auto;object-fit:contain}.close{display:block;margin:0 0 8px auto;padding:6px 12px;border:0;border-radius:6px;cursor:pointer}
+    :root{--wine:#442536;--rose:#a45f70;--cream:#fffaf5;--gold:#d3b27a;--ink:#33272b;--muted:#766b6d;--paper:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;color:var(--ink);background:var(--cream);font-family:Georgia,"Times New Roman",serif;line-height:1.65}a{color:inherit}
+    .hero{min-height:78vh;display:grid;place-items:center;padding:72px 22px;text-align:center;color:#fff;background:radial-gradient(ellipse at 50% 20%,rgba(196,139,145,.48),transparent 48%),linear-gradient(145deg,#281923,#62394d 58%,#35202e);position:relative;overflow:hidden}.hero:after{content:"❦";position:absolute;right:5%;bottom:-100px;color:rgba(255,255,255,.07);font-size:24rem;pointer-events:none}.hero-content{position:relative;z-index:1;max-width:760px}.eyebrow{color:#f0d7b1;letter-spacing:.2em;text-transform:uppercase;font:500 .78rem/1.5 Arial,sans-serif}h1{margin:18px 0 4px;font-size:clamp(3.2rem,10vw,6.5rem);font-weight:normal;line-height:1.05}.ornament{color:var(--gold);font-size:2rem}.hero p{margin:10px 0;font-size:clamp(1.05rem,3vw,1.3rem)}.hero-date{margin-top:25px!important;color:#f0d7b1;letter-spacing:.14em}
+    nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;flex-wrap:wrap;gap:8px 30px;padding:13px 18px;background:rgba(255,250,245,.97);border-bottom:1px solid #eadfd9;box-shadow:0 4px 16px rgba(48,24,37,.05)}nav a{color:var(--wine);text-decoration:none;font:600 .9rem Arial,sans-serif;padding:4px 0}nav a:hover,nav a:focus-visible{color:var(--rose)}
+    main{max-width:1100px;margin:auto;padding:0 24px}section{padding:clamp(58px,9vw,92px) 0}.intro,.section-heading{text-align:center}h2{margin:0 0 10px;color:var(--wine);font-size:clamp(2.4rem,6vw,3.7rem);font-weight:normal;line-height:1.2}.section-heading>p{color:var(--muted);margin:8px auto 0}.intro-copy{max-width:760px;margin:22px auto 0;font-size:1.08rem}.welcome{color:var(--rose);font-weight:bold}
+    .events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}.event{padding:28px;background:var(--paper);border:1px solid #eee2dc;border-radius:16px;box-shadow:0 12px 30px rgba(74,38,56,.07)}.event-date{color:var(--rose);font:700 .8rem/1.5 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}.event h3{margin:9px 0;color:var(--wine);font-size:1.45rem}.event p{margin:8px 0}.map-link{display:inline-flex;gap:7px;align-items:center;margin-top:10px;color:var(--wine);font:700 .9rem Arial,sans-serif;text-decoration-color:var(--gold);text-underline-offset:4px}
+    .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}.photo-card{margin:0;overflow:hidden;background:var(--paper);border:1px solid #eee2dc;border-radius:14px;box-shadow:0 10px 28px rgba(74,38,56,.07)}.photo-button{position:relative;display:block;width:100%;height:300px;padding:0;overflow:hidden;border:0;background:#f0e7e5;cursor:zoom-in}.photo-button img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}.photo-button:hover img{transform:scale(1.045)}.photo-placeholder{display:none;width:100%;height:100%;padding:22px;place-content:center;color:#725d65;text-align:center;background:linear-gradient(145deg,#f3e7e3,#e8d8d6)}.photo-placeholder .heart{display:block;margin-bottom:8px;color:var(--rose);font-size:2rem}.photo-card figcaption{padding:13px 15px;color:var(--ink);font-size:.95rem}
+    .guestbook{padding:clamp(30px,6vw,58px) 24px;border:1px solid #efdfda;border-radius:20px;background:linear-gradient(135deg,#f8eeeb,#fff5ef);text-align:center}.guestbook p{max-width:580px;margin:10px auto 20px;color:var(--muted)}.button{display:inline-block;padding:13px 24px;color:#fff;background:var(--wine);border-radius:30px;font:700 .92rem Arial,sans-serif;text-decoration:none;transition:background .2s,transform .2s}.button:hover{background:var(--rose);transform:translateY(-2px)}footer{padding:28px 20px;color:#fff;background:var(--wine);text-align:center}
+    dialog{width:min(92vw,1000px);max-height:92vh;padding:12px;border:0;border-radius:14px;background:#fff}dialog::backdrop{background:rgba(25,14,20,.84)}dialog img{display:block;max-width:100%;max-height:80vh;margin:auto;object-fit:contain}.close{display:block;margin:0 0 8px auto;padding:8px 12px;border:0;border-radius:7px;background:#f3e9e6;color:var(--wine);cursor:pointer}
+    @media(max-width:780px){.events{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-button{height:260px}}@media(max-width:480px){main{padding:0 16px}nav{gap:5px 17px}nav a{font-size:.82rem}.gallery{gap:12px}.photo-button{height:210px}.photo-card figcaption{padding:10px;font-size:.85rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
-  <header>
-    <div class="hero-content">
-      <div class="eyebrow">Notre célébration · Nos souvenirs</div>
-      <h1>Gloire &amp; Thamar</h1><div class="ornament">❦</div>
-      <p>Un amour, une union, des souvenirs éternels.</p><p>03 janvier 2027</p>
-    </div>
-  </header>
+  <header class="hero"><div class="hero-content"><div class="eyebrow">Notre célébration · Nos souvenirs</div><h1>Gloire &amp; Thamar</h1><div class="ornament" aria-hidden="true">❦</div><p>Un amour, une union, des souvenirs éternels.</p><p class="hero-date">03 JANVIER 2027</p></div></header>
   <nav aria-label="Navigation principale"><a href="#bienvenue">Bienvenue</a><a href="#programme">Programme</a><a href="#album">Album</a><a href="#souvenir">Livre de souvenirs</a></nav>
   <main>
-    <section id="bienvenue" class="intro">
-      <h2>Bienvenue</h2>
-      <p>C’est avec joie et émotion que nous vous annonçons notre mariage. Alors que nous nous apprêtons à unir nos vies, nous souhaitons partager cette heureuse nouvelle avec toutes les personnes qui comptent dans notre histoire.</p>
-      <p>Un mot, un souhait, une prière, une bénédiction ou une photo : chaque attention sera reçue avec gratitude et conservée comme un précieux souvenir.</p>
-      <p class="welcome">♡ Tout le monde est bienvenu pour participer ♡</p>
-    </section>
-    <section id="programme">
-      <div class="section-heading"><h2>Notre programme</h2><p>Nous serons heureux de vous retrouver à chacun de ces moments.</p></div>
-      <div class="events">
-        <article class="event"><div class="event-date">30 décembre 2026 · 10 h 00</div><h3>Mariage civil</h3><p>À Sake, au bureau du groupement Kamuronza.</p><a class="map-link" href="https://maps.app.goo.gl/Ea3YhKyjQNjJ8wn48?g_st=aw" target="_blank" rel="noopener">📍 Voir l’itinéraire</a></article>
-        <article class="event"><div class="event-date">03 janvier 2027 · 9 h 00</div><h3>Mariage religieux</h3><p>À l’aumônerie universitaire de l’ULPGL/Goma.</p><a class="map-link" href="https://maps.app.goo.gl/D1UyhorYu4QkvGhX6?g_st=aw" target="_blank" rel="noopener">📍 Voir l’itinéraire</a></article>
-        <article class="event"><div class="event-date">03 janvier 2027 · 13 h 00</div><h3>Séance photo</h3><p>À l’espace vert de Mawe Hai.</p><a class="map-link" href="https://maps.app.goo.gl/NF3TzwxxbxSD51GM8" target="_blank" rel="noopener">📍 Voir l’itinéraire</a></article>
-      </div>
-    </section>
-    <section id="album">
-      <div class="section-heading"><h2>Notre album</h2><p>Quelques instants de notre histoire. Touchez une photo pour l’agrandir.</p></div>
-      <div class="gallery">
-        <button type="button" data-image="images/photo-1.jpg" aria-label="Agrandir la photo 1"><img src="images/photo-1.jpg" alt="Gloire et Thamar réunis pour un selfie"><span class="caption">Un selfie plein de complicité</span></button>
-        <button type="button" data-image="images/photo-2.jpg" aria-label="Agrandir la photo 2"><img src="images/photo-2.jpg" alt="Gloire et Thamar souriants"><span class="caption">Un sourire partagé</span></button>
-        <button type="button" data-image="images/photo-3.jpg" aria-label="Agrandir la photo 3"><img src="images/photo-3.jpg" alt="Gloire et Thamar devant un mur de pierre"><span class="caption">Un instant à deux</span></button>
-        <button type="button" data-image="images/photo-4.jpg" aria-label="Agrandir la photo 4"><img src="images/photo-4.jpg" alt="Gloire et Thamar lors d’une soirée"><span class="caption">Une soirée élégante</span></button>
-      </div>
-    </section>
-    <section id="souvenir"><div class="guestbook"><h2>Déposez votre souvenir</h2><p>Laissez-nous un mot, une prière ou une bénédiction.</p><a href="mailto:gloirekamundu@gmail.com">Nous écrire</a></div></section>
+    <section id="bienvenue" class="intro"><div class="eyebrow" style="color:var(--rose)">Une belle aventure à célébrer</div><h2>Bienvenue</h2><div class="intro-copy"><p>C’est avec joie et émotion que nous vous annonçons notre mariage. Alors que nous nous apprêtons à unir nos vies, nous souhaitons partager cette heureuse nouvelle avec toutes les personnes qui comptent dans notre histoire.</p><p>Un mot, un souhait, une prière, une bénédiction ou une photo : chaque attention sera reçue avec gratitude et conservée comme un précieux souvenir de cette étape de notre vie.</p><p class="welcome">♡ Tout le monde est bienvenu pour participer ♡</p></div></section>
+    <section id="programme"><div class="section-heading"><div class="eyebrow" style="color:var(--rose)">À vos agendas</div><h2>Le programme</h2><p>Nous serons heureux de vous retrouver à chacun de ces moments.</p></div><div class="events">
+      <article class="event"><div class="event-date">30 décembre 2026 · 10 h 00</div><h3>Mariage civil</h3><p>À Sake, au bureau du groupement Kamuronza.</p><a class="map-link" href="https://maps.app.goo.gl/Ea3YhKyjQNjJ8wn48?g_st=aw" target="_blank" rel="noopener noreferrer">📍 Voir l’itinéraire</a></article>
+      <article class="event"><div class="event-date">03 janvier 2027 · 9 h 00</div><h3>Mariage religieux</h3><p>À l’aumônerie universitaire de l’ULPGL/Goma.</p><a class="map-link" href="https://maps.app.goo.gl/D1UyhorYu4QkvGhX6?g_st=aw" target="_blank" rel="noopener noreferrer">📍 Voir l’itinéraire</a></article>
+      <article class="event"><div class="event-date">03 janvier 2027 · 13 h 00</div><h3>Séance photo</h3><p>À l’espace vert de Mawe Hai.</p><a class="map-link" href="https://maps.app.goo.gl/NF3TzwxxbxSD51GM8" target="_blank" rel="noopener noreferrer">📍 Voir l’itinéraire</a></article>
+    </div></section>
+    <section id="album"><div class="section-heading"><div class="eyebrow" style="color:var(--rose)">Nos moments précieux</div><h2>Notre album</h2><p>Quelques instants de notre histoire. Ajoutez vos photos dans le dossier <code>images/</code> pour les afficher ici.</p></div><div class="gallery">
+      <figure class="photo-card"><button class="photo-button" type="button" data-image="images/photo-1.jpg" aria-label="Agrandir la photo 1"><img src="images/photo-1.jpg" alt="Gloire et Thamar réunis pour un selfie"><span class="photo-placeholder"><span><span class="heart">♡</span>Photo à ajouter<br><small>images/photo-1.jpg</small></span></span></button><figcaption>Un selfie plein de complicité</figcaption></figure>
+      <figure class="photo-card"><button class="photo-button" type="button" data-image="images/photo-2.jpg" aria-label="Agrandir la photo 2"><img src="images/photo-2.jpg" alt="Gloire et Thamar souriants"><span class="photo-placeholder"><span><span class="heart">♡</span>Photo à ajouter<br><small>images/photo-2.jpg</small></span></span></button><figcaption>Un sourire partagé</figcaption></figure>
+      <figure class="photo-card"><button class="photo-button" type="button" data-image="images/photo-3.jpg" aria-label="Agrandir la photo 3"><img src="images/photo-3.jpg" alt="Gloire et Thamar devant un mur de pierre"><span class="photo-placeholder"><span><span class="heart">♡</span>Photo à ajouter<br><small>images/photo-3.jpg</small></span></span></button><figcaption>Un instant à deux</figcaption></figure>
+      <figure class="photo-card"><button class="photo-button" type="button" data-image="images/photo-4.jpg" aria-label="Agrandir la photo 4"><img src="images/photo-4.jpg" alt="Gloire et Thamar lors d’une soirée"><span class="photo-placeholder"><span><span class="heart">♡</span>Photo à ajouter<br><small>images/photo-4.jpg</small></span></span></button><figcaption>Une soirée élégante</figcaption></figure>
+    </div></section>
+    <section id="souvenir"><div class="guestbook"><div class="eyebrow" style="color:var(--rose)">Un mot du cœur</div><h2>Déposez votre souvenir</h2><p>Laissez-nous un mot, un souhait, une prière ou une bénédiction. Votre message nous fera très plaisir.</p><a class="button" href="mailto:gloirekamundu@gmail.com?subject=Un%20souvenir%20pour%20Gloire%20et%20Thamar">Nous écrire</a></div></section>
   </main>
   <footer>Gloire &amp; Thamar · Merci de faire partie de notre histoire ♥</footer>
-  <dialog id="photo-dialog" aria-label="Photo agrandie"><button class="close" type="button" aria-label="Fermer">Fermer ✕</button><img id="large-photo" src="" alt="Photo agrandie"></dialog>
+  <dialog id="photo-dialog" aria-label="Photo agrandie"><button class="close" type="button" aria-label="Fermer">Fermer ✕</button><img id="large-photo" src="" alt="Photo agrandie de Gloire et Thamar"></dialog>
   <script>
-    const dialog=document.querySelector("#photo-dialog");const largePhoto=document.querySelector("#large-photo");
-    document.querySelectorAll(".gallery button").forEach(button=>button.addEventListener("click",()=>{largePhoto.src=button.dataset.image;dialog.showModal()}));
-    document.querySelector(".close").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",event=>{if(event.target===dialog)dialog.close()});
+    const dialog=document.querySelector('#photo-dialog');const largePhoto=document.querySelector('#large-photo');
+    document.querySelectorAll('.photo-card').forEach(card=>{const button=card.querySelector('.photo-button');const image=card.querySelector('img');const placeholder=card.querySelector('.photo-placeholder');const showPlaceholder=()=>{image.hidden=true;placeholder.style.display='grid';button.style.cursor='default';button.setAttribute('aria-label','Photo à ajouter au dossier images')};image.addEventListener('error',showPlaceholder);if(image.complete&&image.naturalWidth===0)showPlaceholder();button.addEventListener('click',()=>{if(!image.naturalWidth)return;largePhoto.src=image.src;largePhoto.alt=image.alt;dialog.showModal()})});
+    document.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
   </script>
 </body>
 </html>
